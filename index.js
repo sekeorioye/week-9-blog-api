@@ -5,6 +5,8 @@ const connectDB = require("./database/connectDB");
 const articleRoutes = require("./routes/article-routes");
 const errorHandler = require("./middlewares/errorHandler");
 const logger = require("./middlewares/logger");
+const userRoutes = require("./routes/user-routes");
+c
 
 app.use(logger);
 require("dotenv").config();
@@ -17,6 +19,7 @@ app.use(cors("*"));
 
 
 app.use(articleRoutes);
+app.use(userRoutes);
 
 
 
